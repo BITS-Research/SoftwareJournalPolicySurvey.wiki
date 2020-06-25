@@ -25,7 +25,7 @@ The data reported by the original survey is as follows:
 
 ![](https://github.com/BITS-Research/SoftwareJournalPolicySurvey/blob/master/Screen%20Shot%202020-06-25%20at%207.55.10%20AM.png)
 
-- the exploitation, i.e., an indicator of the amount of data papers currently published (up to December July 2020); 
+- the exploitation, i.e., an indicator of the amount of data papers currently published (up to July 2020); 
 - the offering, i.e., the number of journals supporting data papers (NOT APPLICABLE); 
 - the index, i.e., the number of journals indexed by professional services (e.g. we used Thomson Reuters Web of Science); 
 - the length, i.e., an average “size” for data papers (“n” stands for “normal” meaning that there is no limitation for data papers, “s” stands for “small” meaning that data papers are expected to be up to 4 pages); 
