@@ -15,7 +15,9 @@ Below are some further elaborations on the two sets of data gathered:
 
 ### Journal Overview 
 
-This is going to require a lot of data gathering. The data reported by the original survey is as follows: 
+This is going to require a lot of data gathering. I have started a google sheet for this here: https://docs.google.com/spreadsheets/d/15e7zGOIJpePFKgDIt9jkslQQWvkRjTZ7PDY8BgwDtN8/edit?usp=sharing
+
+The data reported by the original survey is as follows: 
 
 - the nature, i.e., whether the journal publishes only data papers (“pure”) or any typology of paper including data papers (“mixed”); 
 - the subject extent, i.e., the number of subjects covered; 
