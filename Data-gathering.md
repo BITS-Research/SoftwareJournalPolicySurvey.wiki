@@ -25,11 +25,38 @@ The data reported by the original survey is as follows:
 
 ![](https://github.com/BITS-Research/SoftwareJournalPolicySurvey/blob/master/Screen%20Shot%202020-06-25%20at%207.55.10%20AM.png)
 
-- the exploitation, i.e., an indicator of the amount of data papers currently published (up to July 2020); 
-- the offering, i.e., the number of journals supporting data papers (NOT APPLICABLE); 
+- the exploitation, i.e., an indicator of the amount of software papers currently published (up to July 2020); 
+- - We need to determine a way to do this for each journal - the date range should be Jan 2014 - June 2020
+
+- the offering, i.e., the number of journals supporting data papers;
+- - I have added this column to our spreadsheet 
+ 
 - the index, i.e., the number of journals indexed by professional services (e.g. we used Thomson Reuters Web of Science); 
+
 - the length, i.e., an average “size” for data papers (“n” stands for “normal” meaning that there is no limitation for data papers, “s” stands for “small” meaning that data papers are expected to be up to 4 pages); 
+
 - the open access nature, i.e., whether the journal is an open access one or not.
 
-### Software Descriptions
+### Software Papers 
 
+"The concept of a data paper has at least two elements that have to be materialized into concrete and identifiable infor-mation objects: the data set (the subject of the data paper)and the data paper itself (the artifact produced to describe the data set)." The same holds true for Software - there should be an identifiable software artifact, as well as 
+
+#### Concepts and Naming
+
+We need to come up with the a comprehensive list of the ways that software contributions are described. This probably includes something like: 
+- - Software as part of empirical publication 
+- - Software paper standalone - just describes the software
+- - Systems paper that includes description of technical architecture including software components 
+- - Etc 
+
+#### How Journals Describe Software Contributions
+First, read the "How Data Journals Describe Data Sets" in the original paper. 
+Next, we need to do some comparison of what is required for a software publication across all journals. 
+
+The comparison should include:
+
+
+- How software is made accessible (is it to be archived in a repository, provided as part of the submission, as a code-ocean integration, etc)
+- In what format is the software supposed to be submitted (native format, ASCII (e.g. https://www.jstatsoft.org/pages/view/authors) 
+- Does the journal require software comments in the code? (required, not required, suggested) 
+- Does the journal require related documentation? (required, not required, suggested) 
