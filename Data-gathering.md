@@ -1,4 +1,8 @@
-In the survey we are loosely following for a method - the authors did to sets of things: 
+A previous study on data publishing offered a useful framework to measure and report on "alternative" publication models. 
+
+The goal of this study is to replicate (where possible) these methods for software publications. 
+
+Here is a mapping of what the previous paper did and what we will do for this study: 
 
 1. Reviewed the journals and publishers from a list of data journals they constructed by hand. We have reused (and I have added some additional journals) this list of software journals from SSI: https://www.software.ac.uk/which-journals-should-i-publish-my-software 
 
